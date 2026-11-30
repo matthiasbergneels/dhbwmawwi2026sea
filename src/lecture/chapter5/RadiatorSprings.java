@@ -2,7 +2,7 @@ package lecture.chapter5;
 
 public class RadiatorSprings {
 
-  static void main(String[] args) throws InterruptedException {
+  public static void main(String[] args) throws InterruptedException {
 
     System.out.println("Anzahl an Autos in Radiator Springs: " + Car.getCarCount());
 
@@ -10,6 +10,8 @@ public class RadiatorSprings {
     Car sally = new Car(Car.COLOR_BLUE, "301PCE", 350, Car.Brands.PORSCHE);
     Car hook = new Car(Car.COLOR_RUSTY, "A113", 9990, Car.Brands.HOOKER);
     Car randomCar = new Car();
+
+    System.out.println(lightningMcQueen);
 
     System.out.println("Anzahl an Autos in Radiator Springs: " + Car.getCarCount());
 

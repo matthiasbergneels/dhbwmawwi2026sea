@@ -1,6 +1,6 @@
 package lecture.chapter6;
 
-public class Animal {
+public abstract class Animal {
 
   private String name;
   private float weight;
@@ -13,15 +13,13 @@ public class Animal {
     setWeight(weight);
   }
 
-  public void breathe() {
-    System.out.println("Das Tier " + name + " atmet!");
-  }
+  public abstract void breathe();
 
   public void eat(){
     System.out.println("Das Tier " + name + " frisst!");
   }
 
-  public void move(){
+  public final void move(){
     System.out.println("Das Tier " + name + " bewegt sich!");
   }
 
@@ -47,5 +45,10 @@ public class Animal {
 
   public void setHeight(float height) {
     this.height = height;
+  }
+
+  @Override
+  public String toString() {
+    return "Name: " + name + ", Gewicht: " + weight + ", Größe: " + height;
   }
 }
