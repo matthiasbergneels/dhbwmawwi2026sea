@@ -1,6 +1,6 @@
 package lecture.chapter7;
 
-public class Hotel implements Bookable {
+public class Hotel implements PriorityBookable {
 
   private int roomCount;
   private int bookedRoomCount;
@@ -26,5 +26,8 @@ public class Hotel implements Bookable {
     return true;
   }
 
-
+  @Override
+  public boolean priorityBooking(int slots) {
+    return false;
+  }
 }
