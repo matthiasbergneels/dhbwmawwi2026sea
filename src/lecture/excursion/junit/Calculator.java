@@ -4,8 +4,7 @@ public class Calculator {
 
 
   double add(double numberA, double numberB){
-
-    return 0;
+    return numberA + numberB;
   }
 
 }
