@@ -6,7 +6,6 @@ public final class Dog extends Animal {
 
   public Dog(String name, float weight, float height, String breed) {
     super(name, weight, height);
-
     this.breed = breed;
   }
 
